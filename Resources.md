@@ -13,5 +13,5 @@ It is important to understand Docker images:
 
 [Best practices for writing Dockerfiles](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/)
 
-Codenvy uses Docker compose functionality to configure/link simultaneous Docker instances, e.g., UI and services.
-[Docker Compose file reference](https://docker.github.io/compose/compose-file/)
+Codenvy uses [Docker compose functionality](https://docker.github.io/compose/compose-file/) to configure/link simultaneous Docker instances, e.g., UI and services.
+
