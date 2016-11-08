@@ -15,3 +15,4 @@ It is important to understand Docker images:
 
 Codenvy uses [Docker compose functionality](https://docker.github.io/compose/compose-file/) to configure/link simultaneous Docker instances, e.g., UI and services.
 
+[Derik Chamorro's Common Dockerfile Mistakes](https://developer.atlassian.com/blog/2016/06/common-dockerfile-mistakes/)
