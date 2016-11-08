@@ -10,5 +10,6 @@ Example: I had a lot of trouble understanding that when I added a layer atop som
 It is important to understand Docker images:
 
 [Working with Docker Images](https://docs.docker.com/engine/tutorials/dockerimages/)
+
 [Best practices for writing Dockerfiles](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/)
 
