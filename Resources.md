@@ -1,4 +1,4 @@
-This is our first project using Codenvy, Eclipse Che, Docker, Apache MessageQ, Google Protocol Buffers and Vaadin.
+This is our first project using [Codenvy](https://codenvy.com/), [Eclipse Che](http://www.eclipse.org/che/), [Docker](https://www.docker.com/), [Apache Active MessageQ](http://activemq.apache.org/), [Google Protocol Buffers](https://developers.google.com/protocol-buffers/) and [Vaadin](https://vaadin.com/home).
 
 [Docker Docs](https://docs.docker.com/)
 
