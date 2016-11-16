@@ -26,3 +26,7 @@ We will wrap objects via Google protocol buffers so that the objects exchanged t
 ### Apache ActiveMQ
 
 Communication between service consumer and service supplier and among services will be mediated by Apache ActiveMQ message bus. This mediation will be abstracted via the service library, and, the messages exchanged over the message bus will be Google protocol buffer data exchange objects.
+
+## What do Codenvy, Eclipse Che and Docker have to do with this?
+
+This is a simple POC application but there are already a lot of parts for a software developer to manage. Maintaining a software development environment configured for development of components with complex stacks is a challenge, and, having a dozen developers each maintaining these environments seems like wasted effort. The promise of Codenvy/Eclipse Che/Docker is that we can maintain just one development environment, and that any developer assigned tasks on the project can access that environment with a URL and become instantly productive with the single consistent development environment. And of course there has to be some way to build and test products and subsequently deploy built products into a production environment and ideally the developer environment and the build/test environment and the production environment should share configuration specifications so that those runtime configuration specifications are also easily maintained and shared.
